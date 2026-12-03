@@ -1,4 +1,4 @@
-export const CONTACT={email:'neuropragya22@gmail.com',phone:'+91 9974096180',tel:'+919974096180',
+export const CONTACT={email:'neuropragya22@gmail.com',displayEmail:'cto@neuropragya.tech',phone:'+91 9974096180',tel:'+919974096180',
 address:'Aaradhya Bungalows, opposite Apollo Manufacturing Factory, Limda, Waghodia Road, Vadodara-391760, Gujarat, India'};
 export const COMPANY={name:'NeuroPragya Private Limited',cin:'U72100GJ2026PTC177596',inc:'08 June 2026'};
 export const FOCUS=[
