@@ -103,8 +103,7 @@ The `dist/` output is fully static — deploy to GitHub Pages, Netlify, Vercel, 
 CIN: U72100GJ2026PTC177596 · Incorporated: 08 June 2026
 Vadodara, Gujarat, India
 
-- Email: neuropragya22@gmail.com
-- Phone: +91 9974096180
+- Email: cto@neuropragya.tech
 
 For full technical documentation see [`DOCUMENTATION.md`](./DOCUMENTATION.md).
 
