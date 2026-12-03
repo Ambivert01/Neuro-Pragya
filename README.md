@@ -2,6 +2,9 @@
 
 Official marketing website for **NeuroPragya Private Limited** — a neuroscience and healthcare technology company building affordable, portable biosensing devices for early detection of neurodegenerative disorders.
 
+> *Empowering Minds. Enriching Lives.*
+> *Science. Innovation. Empathy. For a healthier brain. For a better future.*
+
 > **Mastiksh Yantra** is under development and is not yet a certified diagnostic device.
 
 ## Live Links

@@ -22,7 +22,16 @@
 
 ## 1. Project Overview
 
-NeuroPragya Private Limited (CIN: U72100GJ2026PTC177596, incorporated 08 June 2026) is a neuroscience and healthcare technology company based in Vadodara, Gujarat, India. Their flagship product is **Mastiksh Yantra** — a semi-automated electrochemical biosensing platform for early detection of neurodegenerative disorders (Alzheimer's, Parkinson's) via blood-based biomarkers.
+NeuroPragya Private Limited (CIN: U72100GJ2026PTC177596, incorporated 08 June 2026) is a neuroscience and healthcare technology company based in Vadodara, Gujarat, India.
+
+**Tagline:** *Empowering Minds. Enriching Lives.*
+**Brand footer line:** *Science. Innovation. Empathy. For a healthier brain. For a better future.*
+
+**About Us (official copy):** We combine neuroscience, advanced technology and empathy to develop research-driven diagnostic and screening solutions that support brain health and improve quality of life.
+
+**Our Vision (official copy):** To become a leading force in neurotechnology by delivering reliable, non-invasive and cost-effective diagnostic solutions that empower individuals and healthcare providers across India and beyond.
+
+Their flagship product is **Mastiksh Yantra™** — a semi-automated electrochemical biosensing platform for early detection of neurodegenerative disorders (Alzheimer's, Parkinson's) via blood-based biomarkers.
 
 This repository is the **public marketing website** for NeuroPragya. It is a fully client-side React SPA with no backend, deployed as static files.
 
@@ -675,7 +684,9 @@ NeuroPragya has developed a separate machine learning model for neurodegenerativ
 **What it does:**
 - Takes blood biomarker inputs: NfL, GFAP, Aβ42/40, p-tau181/217.
 - Runs an ML classification model to predict likelihood of neurodegenerative disease.
-- Outputs a diagnostic result that maps to what Mastiksh Yantra displays on its touchscreen.
+- Outputs a diagnostic result that maps to what Mastiksh Yantra™ displays on its touchscreen.
+
+**Brochure context:** The official NeuroPragya brochure specifically highlights NfL and GFAP as the primary blood-based biomarkers for early neurodiagnosis. Aβ42/40 and p-tau181/217 are additionally covered on the website's Technology page. The brochure does not publish dataset details, ML model architecture, diagnostic thresholds, or validation results — those are internal.
 
 **Relationship to this website:**
 - This website (`neuropragya.tech`) is the marketing/informational frontend only.
